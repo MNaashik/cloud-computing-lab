@@ -1,0 +1,13 @@
+# Maven & IDE artifacts
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.iml
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets & local env
+*.pem
+*.csv
+.env
+*.log
