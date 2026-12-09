@@ -10,7 +10,7 @@ permissions:
 
 env:
   AWS_REGION: ap-southeast-2
-  ECR_REPOSITORY: student-service
+  ECR_REPOSITORY: lab-student-service
   SONAR_PROJECT_KEY: MNaashik_cloud-computing-lab
   SONAR_ORGANIZATION: mnaashik
 
