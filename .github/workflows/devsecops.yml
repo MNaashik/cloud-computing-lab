@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 env:
-  AWS_REGION: ap-south-1
+  AWS_REGION: ap-southeast-2
   ECR_REPOSITORY: student-service
   SONAR_PROJECT_KEY: MNaashik_cloud-computing-lab
   SONAR_ORGANIZATION: mnaashik
